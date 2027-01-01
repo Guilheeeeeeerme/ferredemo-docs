@@ -1,3 +1,5 @@
+**Status:** historical 2026-09-14 atlas plan/spec. Live public map is `docs/en/reference/live-map.md`. Do not treat Headroom, Loki/Grafana, or three-products-in-production as current runtime.
+
 # Technical Atlas Design
 
 ## Goal

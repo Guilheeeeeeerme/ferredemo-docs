@@ -7,8 +7,11 @@ Do not claim or invent:
 - **Token streaming** UIs
 - **Full semantic RAG** (Argus partial only; Quizzeira embeddings unused in gen; PromptDesk none)
 - Quizzeira **question-bank seed**
-- Quizzeira **Headroom** without infra network/auth fix
+- Quizzeira or Argus **public hosts** that the live map does not list
+- Login, API, database, live cameras, or crawler on the Argus or Concurseria guest hosts
+- Headroom as a live LLM proxy
+- Grafana / Loki / Alloy as the current shared observability plane
 - Production Auth0 for Argus without an explicit task
 - Secrets, real API keys, or VPS credential material
 
-Infra production deploy ownership stays in the **infra** repo (Jenkins) — this site documents architecture, not the Hostinger runbook (see infra `docs/OPERATIONS.md`).
+Public runtime map: [live map](./live-map). App deploys stay in each app repository. This site documents architecture and the live host list. It is not the Hostinger runbook.

@@ -1,6 +1,8 @@
 # ferredemo-docs
 
-Public VitePress site for the Ferre ecosystem: **PromptDesk**, **Quizzeira**, **Argus**, and shared standards.
+Public VitePress site for the Ferre live map and architecture atlas.
+
+**Live map:** `gflab.dev` hosts `decisions`, `deploy`, `rigbench`, `promptdesk`, `promptdesk-api`, `promptdesk-support`, `argus`, `concurseria`. Argus and Quizzeira are `live` / `mvp-guest` static demos.
 
 **Live:** https://guilheeeeeeerme.github.io/ferredemo-docs/
 

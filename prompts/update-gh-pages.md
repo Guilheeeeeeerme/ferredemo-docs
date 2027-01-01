@@ -1,5 +1,7 @@
 # Prompt: update GitHub Pages (ecosystem docs)
 
+**Live map SoT:** `docs/en/reference/live-map.md`. Public Argus and Concurseria hosts are the static guests `argus.gflab.dev` and `concurseria.gflab.dev`. Do not invent other Argus or Quizzeira public hosts. Do not document Headroom, Loki/Grafana, or Jenkins as live shared planes. Do not republish product Pages from this prompt.
+
 Use this when architecture, AI pipelines, defaults, or guardrails change in
 `quizzeira`, `argus`, `promptdesk`, or `infra`, and the shared VitePress site
 may be stale.
@@ -26,7 +28,7 @@ that touch:
 | PromptDesk auth / SSO | `apps/shared/auth/**`, `SSO_RETURN_ORIGINS`, session TTL |
 | Quizzeira planes | `apps/discovery-*`, `apps/content-*`, `apps/api`, `apps/quiz-corrector`, `packages/worker-kit`, `docs/crawler-redesign-spec.md`, `.env.sample`, compose |
 | Argus pipeline | `services/stream-*`, `services/prompt-eval`, `apps/api/**`, RAG/session env, registries |
-| Shared standards / ops | `infra` Headroom/obs docs, budget/rank env names mirrored in apps |
+| Shared standards / ops | `infra` live map (`docs/LIVE-MAP.md`, `projects.json`), budget/rank env names mirrored in apps |
 
 Record **repo → SHA range** (or single SHAs) and a one-line summary per commit.
 
@@ -75,6 +77,8 @@ gh api -X PUT repos/Guilheeeeeeerme/ferredemo-docs/pages \
 Confirm the Actions run and the live URL
 `https://guilheeeeeeerme.github.io/ferredemo-docs/`.
 
+Do not deploy Cloudflare Pages for Argus or Quizzeira.
+
 ## 5. Checklist — files that usually need doc updates
 
 ### PromptDesk
@@ -99,9 +103,9 @@ Confirm the Actions run and the live URL
 
 ### Infra / shared
 
-- [ ] `en/index.md` shared planes diagram
+- [ ] `en/index.md` and `en/reference/live-map.md`
 - [ ] `en/standards/observability.md`
-- [ ] Headroom notes (Quizzeira OFF)
+- [ ] LLM routing notes (Headroom removed; Gemini and JEV direct)
 
 ### Always
 

@@ -1,5 +1,7 @@
 # Quizzeira architecture
 
+**Live status:** `live` / `mvp-guest` at `https://concurseria.gflab.dev`. The public surface is a static read-only fixture. Crawler and study APIs are not running as a public site. See [live map](/en/reference/live-map).
+
 <div class="flow-explainer"><img src="/atlas/quizzeira-flow.svg" alt="Quizzeira content and study flow." /><div><h3>How it works</h3><p>Discovery, content, and study are independent planes joined by an explicit evaluation gate.</p></div></div>
 
 <span class="status status-verified">VERIFIED</span> Three planes: **Discovery**, **Content**, **Study**. Workers use **runLoop** intervals — not BullMQ.
@@ -22,16 +24,16 @@ flowchart TB
     API[api]
     WEB[web]
     QC[quiz-corrector]
-    MY[(MySQL)]
+    PG[(Postgres quizzeira_study)]
     RD[(Redis)]
   end
   DC --> DPG
   DC --> MINIO
   CW --> CPG
   CQ --> CPG
-  API --> MY
+  API --> PG
   API --> RD
-  QC --> MY
+  QC --> PG
 ```
 
 ## Intervals (defaults)

@@ -1,6 +1,6 @@
 # Sampling & study
 
-<span class="status status-verified">VERIFIED</span> Study plane (MySQL + Redis) samples **Eval-approved** items into study pills; grading via `quiz-corrector` (60s loop).
+<span class="status status-verified">VERIFIED</span> Study plane (Postgres quizzeira_study + Redis) samples **Eval-approved** items into study pills; grading via `quiz-corrector` (60s loop).
 
 ```mermaid
 flowchart LR

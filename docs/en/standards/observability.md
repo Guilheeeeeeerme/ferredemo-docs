@@ -1,22 +1,15 @@
 # Observability
 
-<span class="status status-verified">VERIFIED</span> Shared plane `infra_obs`: **Loki** (24h retention), **Alloy**, **Grafana**.
-
-```mermaid
-flowchart LR
-  A[App containers] --> AL[Alloy]
-  AL --> L[Loki 24h]
-  G[Grafana] --> L
-```
+**Live status:** Grafana / Loki / Alloy are not the current shared plane. See [live map](/en/reference/live-map).
 
 ## Product notes
 
 | Product | Logging policy |
 | --- | --- |
 | PromptDesk | No message/guideline body logs; ids/statuses/models only |
-| Quizzeira | Align with Promptdesk-compatible guardrails |
-| Argus | Log ids/statuses — not raw frame/prompt payloads |
+| Quizzeira | Align with Promptdesk-compatible guardrails. Public runtime is static `mvp-guest` at `concurseria.gflab.dev`. |
+| Argus | Log ids/statuses — not raw frame/prompt payloads. Public runtime is static `mvp-guest` at `argus.gflab.dev`. |
 
 ## What is not claimed
 
-<span class="status status-notfound">NOT FOUND</span> as a shared product mesh: distributed tracing product API, unified Prometheus app metrics contract, or cross-app APM. Ops visibility is primarily logs → Loki → Grafana.
+<span class="status status-notfound">NOT FOUND</span> as a shared product mesh: distributed tracing product API, unified Prometheus app metrics contract, or cross-app APM.

@@ -1,5 +1,5 @@
 # Observabilidade
 
-Plano `infra_obs`: Loki (24h), Alloy, Grafana. Sem malha de tracing de produto compartilhada inventada.
+**Status vivo:** Grafana / Loki / Alloy não são o plano compartilhado atual. Ver [mapa vivo](/pt/reference/live-map).
 
-Ver [English](/en/standards/observability).
+Detalhe: [English](/en/standards/observability).

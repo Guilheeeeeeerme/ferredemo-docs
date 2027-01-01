@@ -1,6 +1,8 @@
 # Argus architecture
 
-<div class="flow-explainer"><img src="/atlas/argus-flow.svg" alt="Argus vision triage flow." /><div><h3>How it works</h3><p>Frames become evidence for a live multimodal evaluation before a human triage decision.</p></div></div>
+**Live status:** `live` / `mvp-guest` at `https://argus.gflab.dev`. The public surface is a static demo with no login, API, or live cameras. This page describes repository architecture, including the unused-on-live-path notes. It is not a live camera service. See [live map](/en/reference/live-map).
+
+<div class="flow-explainer"><img src="/atlas/argus-flow.svg" alt="Argus vision triage flow." /><div><h3>How it works</h3><p>Frames become evidence for a repository multimodal evaluation before a human triage decision.</p></div></div>
 
 <span class="status status-verified">VERIFIED</span> Vision pipeline → API → admin/triage MFEs. Product i18n: **en + pt-BR**.
 

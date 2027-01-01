@@ -4,7 +4,10 @@ function sidebarEn() {
   return [
     {
       text: 'Overview',
-      items: [{ text: 'Ecosystem', link: '/en/' }],
+      items: [
+        { text: 'Ecosystem', link: '/en/' },
+        { text: 'Live map', link: '/en/reference/live-map' },
+      ],
     },
     {
       text: 'Standards',
@@ -52,6 +55,7 @@ function sidebarEn() {
     {
       text: 'Reference',
       items: [
+        { text: 'Live map', link: '/en/reference/live-map' },
         { text: 'Comparison matrix', link: '/en/reference/comparison-matrix' },
         { text: 'Defaults cheatsheet', link: '/en/reference/defaults-cheatsheet' },
         { text: 'Status legend', link: '/en/reference/status-legend' },
@@ -65,7 +69,10 @@ function sidebarPt() {
   return [
     {
       text: 'Visão geral',
-      items: [{ text: 'Ecossistema', link: '/pt/' }],
+      items: [
+        { text: 'Ecossistema', link: '/pt/' },
+        { text: 'Mapa vivo', link: '/pt/reference/live-map' },
+      ],
     },
     {
       text: 'Padrões',
@@ -112,7 +119,7 @@ export default defineConfig({
   base: '/ferredemo-docs/',
   title: 'Ferre Ecosystem',
   description:
-    'Technical architecture docs for PromptDesk, Quizzeira, and Argus — audit-backed, status-tagged.',
+    'Public live map for gflab.dev plus architecture atlas for PromptDesk, Quizzeira, and Argus.',
   cleanUrls: true,
   lastUpdated: true,
   ignoreDeadLinks: true,
@@ -137,6 +144,7 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: 'Overview', link: '/en/' },
+          { text: 'Live map', link: '/en/reference/live-map' },
           { text: 'Standards', link: '/en/standards/guardrails' },
           { text: 'AI Engineering', link: '/en/ai-engineering/' },
           { text: 'PromptDesk', link: '/en/promptdesk/architecture' },
@@ -155,6 +163,7 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: 'Visão geral', link: '/pt/' },
+          { text: 'Mapa vivo', link: '/pt/reference/live-map' },
           { text: 'Padrões', link: '/pt/standards/guardrails' },
           { text: 'AI Engineering', link: '/pt/ai-engineering/' },
           { text: 'PromptDesk', link: '/pt/promptdesk/architecture' },

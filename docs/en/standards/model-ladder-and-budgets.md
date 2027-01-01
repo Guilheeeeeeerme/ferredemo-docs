@@ -1,5 +1,7 @@
 # Model ladder & budgets
 
+**Live status:** see [live map](/en/reference/live-map). Rank tables below are repository defaults, not proof that Argus or Quizzeira are publicly running.
+
 <span class="status status-verified">VERIFIED</span> Shared cheapest-model rank pattern (PromptDesk reference; Argus has rank code that is unused on the live path — see Argus gaps).
 
 ## Rank contract
@@ -35,10 +37,12 @@ Canonical names for other projects:
 
 Fail closed before provider calls when caps are exceeded.
 
-## Headroom
+## LLM routing
 
-| Product | Headroom |
-| --- | --- |
-| PromptDesk | OK via `*_BASE_URL` toward `infra_llm` |
-| Argus | OK via `*_BASE_URL` |
-| Quizzeira | <span class="status status-verified">VERIFIED</span> **OFF** (`LLM_USE_HEADROOM=false`) — see infra `docs/quizzeira-headroom.md` |
+Gemini and JEV are direct public APIs. Headroom / `llm-proxy` is removed and is not a live shared plane. See [live map](/en/reference/live-map).
+
+| Product | Live public runtime | Repository note |
+| --- | --- | --- |
+| PromptDesk | public demo, Gemini Flash-Lite | private platform remains in the repo |
+| Argus | static guest `argus.gflab.dev` (`mvp-guest`) | prompt-eval design stays in the repo |
+| Quizzeira | static guest `concurseria.gflab.dev` (`mvp-guest`) | workers historically kept Headroom off |
